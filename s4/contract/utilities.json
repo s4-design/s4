@@ -1165,7 +1165,6 @@
     "text-wrap--nowrap",
     "text-wrap--wrap",
     "transform",
-    "translate",
     "user-select",
     "user-select--all",
     "user-select--auto",

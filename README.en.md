@@ -164,7 +164,7 @@ s4/
 
 For a custom preset, set `[preset="..."]` on `<html>` before calling `S4()`.
 
-Once connected, all utility classes are available in HTML. Base classes of Formula 1/3 are in `s4/contract/utilities.json` (1202 classes); Formula 2 classes are not listed: they are a prefix + base name from the dictionary, see `s4/contract/formulas.json`.
+Once connected, all utility classes are available in HTML. Base classes of Formula 1/3 are in `s4/contract/utilities.json` (1201 classes); Formula 2 classes are not listed: they are a prefix + base name from the dictionary, see `s4/contract/formulas.json`.
 
 **Example:**
 ```html

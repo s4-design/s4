@@ -18,7 +18,6 @@
         }
         :is(thead, tbody, tfoot) {
             position: var(--position);
-            background-color: var(--background-color);
             tr {
                 :is(th, td) {
                     padding-block: var(--padding-block);

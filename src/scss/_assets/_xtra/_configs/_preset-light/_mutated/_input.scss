@@ -57,6 +57,21 @@
             --background-size: calc(100% - var(--size--1)) var(--size--0p5);
         }
     }
+    [type=checkbox] {
+        &.switch {
+            --min-inline-size: var(--size--6);
+            --background-size: var(--size--3);
+            --border-radius: var(--size--4);
+            --background-image: radial-gradient(circle, currentColor calc(100% - var(--size--1)), transparent calc(100% - var(--size--1)));
+            &:not(:checked) {
+                --color: var(--negative--mute);
+                --background-position: 0% center;
+            }
+            &:checked {
+                --background-position: 100% center;
+            }
+        }
+    }
     [type=radio] {
         --border-radius: var(--size--4);
         &:checked {

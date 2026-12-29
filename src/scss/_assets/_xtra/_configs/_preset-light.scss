@@ -49,7 +49,7 @@
     @include em;
     @include fieldset;
     @include figure;
-    @include h($aria-level: 1, $font-size--delta: $h_font-size--delta, $margin: unset unset var(--margin--s2) unset);
+    @include h($aria-level: 1, $font-size--delta: $h_font-size--delta);
     @include h($aria-level: 2, $font-size--delta: $h_font-size--delta);
     @include h($aria-level: 3, $font-size--delta: $h_font-size--delta);
     @include h($aria-level: 4, $font-size--delta: $h_font-size--delta);

@@ -1,5 +1,6 @@
 @mixin meter() {
-    meter {
+    meter,
+    meter::-webkit-meter-bar {
         --optimum: var(--success);
         --sub-optimum: var(--second);
         --less-sub-optimum: var(--danger);

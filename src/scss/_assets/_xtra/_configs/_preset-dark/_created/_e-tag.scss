@@ -8,7 +8,7 @@
             --padding-inline-end: var(--padding-block);
         }
         > :is(button:last-child, .element--button:last-child) {
-            --padding-inline: var(--padding-inline--s3);
+            --padding-inline: var(--padding--s3);
             --font-size: var(--font-size--s2);
             --border-radius: var(--border-radius--l2);
             > e-icon {

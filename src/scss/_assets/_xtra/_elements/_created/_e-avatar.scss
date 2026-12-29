@@ -12,7 +12,7 @@
         background-position: var(--background-position);
         background-size: var(--background-size);
         > * {
-            grid-row: var(--grid-column);
+            grid-row: var(--grid-row);
             grid-column: var(--grid-column);
         }
     }

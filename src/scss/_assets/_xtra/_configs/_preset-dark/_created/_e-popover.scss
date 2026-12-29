@@ -19,7 +19,7 @@
             &[position$=block-start] {
                 > e-body,
                 > .element--body {
-                    --inset-block-end: 0;
+                    --inset-block-start: 0;
                 }
             }
             &[position$=center] {
@@ -32,7 +32,7 @@
             &[position$=block-end] {
                 > e-body,
                 > .element--body {
-                    --inset-block-start: 0;
+                    --inset-block-end: 0;
                 }
             }
         }
@@ -52,7 +52,7 @@
             &[position$=inline-start] {
                 > e-body,
                 > .element--body {
-                    --inset-inline-end: 0;
+                    --inset-inline-start: 0;
                 }
             }
             &[position$=center]
@@ -64,7 +64,7 @@
             &[position$=inline-end]
                 > e-body,
                 > .element--body {
-                    --inset-inline-start: 0;
+                    --inset-inline-end: 0;
                 }
         }
         &[position^=inline-end] {
@@ -83,7 +83,7 @@
             &[position$=block-start] {
                 > e-body,
                 > .element--body {
-                    --inset-block-end: 0
+                    --inset-block-start: 0;
                 }
             }
             &[position$=center] {
@@ -96,7 +96,7 @@
             &[position$=block-end] {
                 > e-body,
                 > .element--body {
-                    --inset-block-start: 0;
+                    --inset-block-end: 0;
                 }
             }
         }
@@ -116,7 +116,7 @@
             &[position$=inline-start] {
                 > e-body,
                 > .element--body {
-                    --inset-inline-end: 0;
+                    --inset-inline-start: 0;
                 }
             }
             &[position$=center] {
@@ -129,7 +129,7 @@
             &[position$=inline-end] {
                 > e-body,
                 > .element--body {
-                    --inset-inline-start: 0;
+                    --inset-inline-end: 0;
                 }
             }
         }

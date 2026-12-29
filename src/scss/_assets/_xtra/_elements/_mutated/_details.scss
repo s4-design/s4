@@ -10,6 +10,7 @@
         background-clip: var(--background-clip);
         // outline-offset: var(--outline-offset);
         transition: var(--transition);
+        z-index: var(--z-index);
 
         > summary {
             position: var(--position);

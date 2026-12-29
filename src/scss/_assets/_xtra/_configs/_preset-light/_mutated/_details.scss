@@ -8,6 +8,9 @@
         --background: var(--positive--light) linear-gradient(var(--positive--mute));
         --background-clip: padding-box;
         --transition: all var(--transition-duration) var(--transition-timing-function);
+        > details {
+            --margin-block: 0;
+        }
         @if ($hover-active) {
             &:hover{
                 --z-index: 1;
@@ -87,7 +90,8 @@
                 --display: inherit;
             }
         }
-        > e-body {
+        > e-body,
+        > .element--body {
             --display: block;
             --margin-block: var(--margin--s3);
             --margin-inline: var(--margin--s3);
